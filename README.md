@@ -1,31 +1,32 @@
 # Manasa Kannemoni — Portfolio
 
-Personal portfolio website showcasing my education, technical skills, internship experience, projects and certifications.
+Personal portfolio website and full editable source code.
 
-## Live Portfolio
+## Live website
+https://manasa1134.github.io/
 
-- **GitHub Pages:** https://manasa1134.github.io/
-- **Lovable portfolio:** https://manasa-work-and-note.lovable.app/
+## Source code
+The complete React + TypeScript portfolio project is available in [portfolio-source/](./portfolio-source/).
 
-## About
-
-I am a B.Tech Computer Science and Engineering graduate specialising in Artificial Intelligence and Machine Learning. I work with Python, SQL, Excel, Power BI, Pandas, NumPy, Streamlit and AI-assisted application development.
-
-## Portfolio Sections
-
-- About
-- Skills
-- Experience
-- Projects
-- Education
-- Certifications
-- Contact
+It includes the portfolio sections, reusable UI components, 3D visuals, styling, project and profile data, dependencies, tests, and build configuration.
 
 ## Profiles
+- GitHub: https://github.com/manasa1134
+- LinkedIn: https://www.linkedin.com/in/manasa-kannemoni-902921300/
 
-- [GitHub](https://github.com/manasa1134)
-- [LinkedIn](https://www.linkedin.com/in/manasa-kannemoni-902921300/)
+## Run the source locally
+Install Node.js, then run:
 
----
+```bash
+cd portfolio-source
+npm install
+npm run dev
+```
 
-This repository hosts the GitHub Pages version of my personal portfolio. The root `index.html` is the website entry point.
+To create a production build:
+
+```bash
+npm run build
+```
+
+The root `index.html` remains the current GitHub Pages entry point. The full editable source is preserved separately in `portfolio-source/`.
