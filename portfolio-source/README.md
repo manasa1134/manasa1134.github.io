@@ -1,29 +1,28 @@
-# Welcome to your Lovable project
+# Manasa Kannemoni Portfolio — Source Code
 
-This project was built with [Lovable](https://lovable.dev).
+This folder contains the editable React and TypeScript source for my personal portfolio.
 
-## Build with Lovable
+## Included
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
+- Portfolio sections: About, Skills, Experience, Projects, Education, Certifications and Contact
+- Reusable React and UI components
+- Interactive 3D background and skills sphere
+- Portfolio content and project data
+- Styling, tests and build configuration
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
+## Run locally
 
-## Development
+Install Node.js, then run:
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
-
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
+```bash
+npm install
 npm run dev
 ```
 
-## Built with
+Create a production build with:
 
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
+```bash
+npm run build
+```
+
+The GitHub Pages entry point currently remains at the repository root (`index.html`). This folder preserves the full editable application source.
