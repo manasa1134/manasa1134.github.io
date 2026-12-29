@@ -1,32 +1,32 @@
 # Manasa Kannemoni
 
-**B.Tech CSE (Artificial Intelligence & Machine Learning), 2026**  
-Aspiring **Data Analyst | BI Analyst | AI-enabled Analytics** professional based in Hyderabad, India.
+**B.Tech Graduate in Computer Science & Engineering (Artificial Intelligence and Machine Learning) | 2026**  
+**Aspiring Data Analyst | Business Intelligence Analyst**
 
-I enjoy working with data, finding useful business insights, building interactive dashboards, and developing Python-based analytics applications with AI-assisted features.
+I am an entry-level technology professional with a strong interest in data analysis, business intelligence, and problem-solving. I work with Excel, SQL, Python, and Power BI to clean and analyse data, identify trends, develop dashboards, and communicate meaningful insights. I enjoy applying my technical skills through hands-on projects and continuously strengthening my analytical capabilities.
 
 - **Portfolio:** https://manasa1134.github.io/
 - **GitHub:** https://github.com/manasa1134
 - **LinkedIn:** https://www.linkedin.com/in/manasa-kannemoni-902921300/
 - **Location:** Hyderabad, Telangana, India
 
-## Core skills
+## Technical skills
 
 | Area | Skills |
 |---|---|
 | Data analysis | Excel, SQL, Python, Pandas, NumPy, data cleaning, exploratory data analysis (EDA) |
-| BI & visualisation | Power BI, DAX, KPI reporting, dashboard development, Plotly |
-| Programming & apps | Python, Java (basic), HTML, CSS, JavaScript, Streamlit, FastAPI |
-| Machine learning & AI | Scikit-learn, Random Forest, ML fundamentals, Google Gemini API, AI-assisted analytics applications |
+| Business intelligence & visualisation | Power BI, DAX, KPI reporting, dashboard development, Plotly |
+| Programming & application development | Python, Java (basic), HTML, CSS, JavaScript, Streamlit, FastAPI |
+| Machine learning & AI | Scikit-learn, Random Forest, machine learning fundamentals, Google Gemini API |
 | Tools | Git, GitHub, VS Code, Jupyter Notebook |
-| Networking & security | Networking fundamentals, TCP/IP, routing and switching, cybersecurity fundamentals |
+| Networking & security fundamentals | TCP/IP, routing and switching, networking concepts, cybersecurity fundamentals |
 
 **Currently learning:** Microsoft Fabric and Microsoft Azure fundamentals.
 
 ## Featured projects
 
 ### 1. AI-Enhanced Retail Sales & Profit Analysis
-An interactive retail analytics dashboard with business KPIs, advanced sales and customer analysis, Excel/PDF reporting, a Random Forest forecasting baseline, and optional Gemini-powered insights.
+An interactive retail analytics dashboard featuring business KPIs, sales and customer analysis, Excel/PDF reporting, a Random Forest forecasting baseline, and optional Gemini-powered insights.
 
 **Tech:** Python, Pandas, Streamlit, Plotly, Scikit-learn, Gemini API  
 [View repository](https://github.com/manasa1134/AI-Enhanced-Retail-Sales-Profit-Analysis)
@@ -38,12 +38,12 @@ An analytics application for 15,000 e-commerce orders, featuring data cleaning, 
 [View repository](https://github.com/manasa1134/E-Commerce-Sales-Analytics-AI-Dashboard)
 
 ### 3. Help Desk Ticket Analysis – AI Agent
-A help-desk ticket analytics project combining a Power BI dashboard with a natural-language question-answering workflow and validation against Python/Power BI results.
+A help-desk ticket analytics project combining a Power BI dashboard with a natural-language question-answering workflow, with results validated against Python and Power BI analysis.
 
 **Tech:** Python, Pandas, Power BI, n8n, NocoDB, Claude API  
 [View repository](https://github.com/manasa1134/Help-Desk-Ticket-Analysis-AI-Agent)
 
-### More projects
+### Additional projects
 
 - [AI-Powered Supply Chain & Inventory Intelligence](https://github.com/manasa1134/AI-Powered-Supply-Chain-Inventory-Intelligence)
 - [Retail Sales Forecasting](https://github.com/manasa1134/Retail-sales-forecasting)
@@ -52,11 +52,11 @@ A help-desk ticket analytics project combining a Power BI dashboard with a natur
 - [Intelligent Video Surveillance System](https://github.com/manasa1134/Intelligent-Video-Surveillance-System)
 - [Women Safety System](https://github.com/manasa1134/Women-Safety-System)
 
-## Experience & learning
+## Experience & professional learning
 
-- **3Skills – Data Analytics internship:** worked on e-commerce data analysis, data preparation, dashboarding, and analytics application features.
-- **Tata iQ – GenAI Powered Data Analytics Job Simulation (Forage):** completed exploratory data analysis, predictive-modelling framework design, and AI-driven strategy work.
-- **AI-ML Virtual Internship (EduSkills):** practical learning in machine learning workflows and model development.
+- **3Skills – Data Analytics Internship:** Worked on e-commerce data analysis, data preparation, dashboard development, and analytics application features.
+- **Tata iQ – GenAI Powered Data Analytics Job Simulation (Forage):** Completed exploratory data analysis, predictive-modelling framework design, and AI-driven strategy exercises.
+- **AI-ML Virtual Internship (EduSkills):** Gained practical exposure to machine learning workflows and model development.
 
 ## Education
 
@@ -64,16 +64,14 @@ A help-desk ticket analytics project combining a Power BI dashboard with a natur
 - **Diploma, Electrical and Electronics Engineering** — Vatsalya Institute of Science and Technology, 2023
 - **SSC** — Z.P.H.S, 2020
 
-## Career interests
+## Target roles
 
-Seeking fresher and 0–1 year opportunities in the following roles:
+Interested in entry-level and fresher opportunities across:
 
-- **Data & BI:** Data Analyst, Junior Data Analyst, MIS Analyst, Reporting Analyst, BI Analyst, Data Operations Analyst.
-- **IT Support:** IT Support Associate, Service Desk Analyst, Application Support Analyst, Technical Support Engineer, Network Operations (NOC) Trainee.
+- **Data & Business Intelligence:** Data Analyst, Junior Data Analyst, MIS Analyst, Reporting Analyst, BI Analyst, Data Operations Analyst.
+- **IT & Technical Support:** IT Support Associate, Service Desk Analyst, Application Support Analyst, Technical Support Engineer, Network Operations (NOC) Trainee.
 
-Preferred locations: **Hyderabad, Telangana and Remote – India.**
-
-I am continuously improving my technical skills through hands-on projects, structured learning, and practical problem-solving.
+I bring a learning mindset, analytical thinking, and a practical approach to solving problems. I am keen to contribute to a team, learn from real-world business requirements, and grow through hands-on experience.
 
 ---
-*Thanks for visiting my GitHub profile. Feel free to explore the repositories and connect with me on LinkedIn.*
+*Thank you for visiting my profile. Please explore my projects and connect with me on LinkedIn.*
