@@ -103,15 +103,14 @@ const $=s=>document.querySelector(s),RM=matchMedia('(prefers-reduced-motion:redu
 const secs=['about','skills','experience','projects','education','certifications','contact'];
 $('#nv').innerHTML=secs.map(s=>`<li><a href="#${s}">${s[0].toUpperCase()+s.slice(1)}</a></li>`).join('');
 const D={
-stats:[[8.2,1,'','CGPA (B.Tech)'],[10,0,'+','Projects'],[3,0,'','Internships / Simulations'],[4,0,'','Certifications']],
+stats:[[8.2,1,'','CGPA (B.Tech)'],[10,0,'+','Projects'],[2,0,'','Internships / Simulations'],[4,0,'','Certifications']],
 skills:{'Programming':['Python','SQL','Java'],'Web':['HTML','CSS','JavaScript'],
 'Data & Analytics':['Pandas','NumPy','Excel','Data Cleaning','EDA','Power BI','DAX','Matplotlib','Plotly','KPI Reporting'],
 'AI & ML':['Machine Learning Fundamentals','Scikit-learn','Random Forest','YOLOv8','OpenCV','Google Gemini API','Claude API','Generative AI','AI-Powered Application Development'],
 'Tools':['Git','GitHub','VS Code','Streamlit','FastAPI','Jupyter Notebook','n8n','NocoDB'],
 'Networking & Security':['TCP/UDP/IP','Routing','Switching','Wireless (Wi-Fi, LTE, Bluetooth)','Cybersecurity basics'],
 'AI Tools':['ChatGPT','Claude','Microsoft Copilot'],'Soft Skills':['Communication','Teamwork','Problem-solving','Adaptability','Analytical thinking']},
-ex:[['Intern','3Skills','Oct 2026 – Dec 2026 · Remote',['Analysed a 15,000-record e-commerce dataset for sales trends, customer purchasing patterns, discounts and profitability.','Performed data cleaning, preprocessing and EDA using Python, Pandas and Excel.','Built an interactive Power BI dashboard with KPIs and DAX measures.','Independently integrated AI-powered features into analytics applications for interactive data exploration and automated insight generation.']],
-['Tata iQ – GenAI Powered Data Analytics Job Simulation','Forage','Completed 16 August 2025',['EDA with Generative AI tools to assess data quality and risk indicators.','Proposed a no-code predictive modelling framework for customer delinquency risk.','Designed an AI-driven collections strategy using agentic AI and automation with ethical AI, compliance and scalability considerations.']],
+ex:[['Tata iQ – GenAI Powered Data Analytics Job Simulation','Forage','Completed 16 August 2025',['EDA with Generative AI tools to assess data quality and risk indicators.','Proposed a no-code predictive modelling framework for customer delinquency risk.','Designed an AI-driven collections strategy using agentic AI and automation with ethical AI, compliance and scalability considerations.']],
 ['AI-ML Virtual Internship','Eduskills (Google Developers)','Apr 2025 – Jun 2025 · Remote',['Built ML models in Python reaching 85%+ accuracy on multimedia datasets of 50k+ entries using preprocessing and feature engineering.','Streamlined training pipelines, cutting training time by 25%.']]],
 pj:[['Internship','AI-Enhanced Retail Sales & Profit Analysis','Streamlit KPI dashboard with a Gemini-powered AI chatbot for business insights and a Random Forest sales forecast.','3-month sales forecast','Python,Pandas,NumPy,Streamlit,Plotly,Scikit-learn,Gemini API','AI-Enhanced-Retail-Sales-Profit-Analysis'],
 ['Internship','E-Commerce Sales Analytics AI Dashboard','15,000+ records with SQL analysis, KPI tracking, RFM segmentation, discount analysis, forecasting and an AI chatbot.','₹4,93,84,840 sales · ₹73,77,771 profit','Python,Pandas,SQL,FastAPI,Streamlit,Plotly,Gemini API,HTML/CSS/JS','E-Commerce-Sales-Analytics-AI-Dashboard'],
