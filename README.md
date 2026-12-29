@@ -52,7 +52,7 @@ A help-desk ticket analytics project combining a Power BI dashboard with a natur
 - [Intelligent Video Surveillance System](https://github.com/manasa1134/Intelligent-Video-Surveillance-System)
 - [Women Safety System](https://github.com/manasa1134/Women-Safety-System)
 
-## Experience & professional learning
+## Professional learning
 
 - **3Skills – Data Analytics Internship:** Worked on e-commerce data analysis, data preparation, dashboard development, and analytics application features.
 - **Tata iQ – GenAI Powered Data Analytics Job Simulation (Forage):** Completed exploratory data analysis, predictive-modelling framework design, and AI-driven strategy exercises.
