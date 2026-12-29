@@ -66,9 +66,14 @@ A help-desk ticket analytics project combining a Power BI dashboard with a natur
 
 ## Career interests
 
-Open to entry-level and fresher opportunities in **Data Analytics, Junior Data Analyst, MIS/Reporting Analyst, BI/Data Operations, and AI-enabled analytics** roles.
+Seeking fresher and 0–1 year opportunities in the following roles:
 
-I am continuously improving my skills through hands-on projects, structured learning, and practical problem-solving.
+- **Data & BI:** Data Analyst, Junior Data Analyst, MIS Analyst, Reporting Analyst, BI Analyst, Data Operations Analyst.
+- **IT Support:** IT Support Associate, Service Desk Analyst, Application Support Analyst, Technical Support Engineer, Network Operations (NOC) Trainee.
+
+Preferred locations: **Hyderabad, Telangana and Remote – India.**
+
+I am continuously improving my technical skills through hands-on projects, structured learning, and practical problem-solving.
 
 ---
 *Thanks for visiting my GitHub profile. Feel free to explore the repositories and connect with me on LinkedIn.*
