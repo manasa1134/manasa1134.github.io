@@ -1,32 +1,74 @@
-# Manasa Kannemoni — Portfolio
+# Manasa Kannemoni
 
-Personal portfolio website and full editable source code.
+**B.Tech CSE (Artificial Intelligence & Machine Learning), 2026**  
+Aspiring **Data Analyst | BI Analyst | AI-enabled Analytics** professional based in Hyderabad, India.
 
-## Live website
-https://manasa1134.github.io/
+I enjoy working with data, finding useful business insights, building interactive dashboards, and developing Python-based analytics applications with AI-assisted features.
 
-## Source code
-The complete React + TypeScript portfolio project is available in [portfolio-source/](./portfolio-source/).
+- **Portfolio:** https://manasa1134.github.io/
+- **GitHub:** https://github.com/manasa1134
+- **LinkedIn:** https://www.linkedin.com/in/manasa-kannemoni-902921300/
+- **Location:** Hyderabad, Telangana, India
 
-It includes the portfolio sections, reusable UI components, 3D visuals, styling, project and profile data, dependencies, tests, and build configuration.
+## Core skills
 
-## Profiles
-- GitHub: https://github.com/manasa1134
-- LinkedIn: https://www.linkedin.com/in/manasa-kannemoni-902921300/
+| Area | Skills |
+|---|---|
+| Data analysis | Excel, SQL, Python, Pandas, NumPy, data cleaning, exploratory data analysis (EDA) |
+| BI & visualisation | Power BI, DAX, KPI reporting, dashboard development, Plotly |
+| Programming & apps | Python, Java (basic), HTML, CSS, JavaScript, Streamlit, FastAPI |
+| Machine learning & AI | Scikit-learn, Random Forest, ML fundamentals, Google Gemini API, AI-assisted analytics applications |
+| Tools | Git, GitHub, VS Code, Jupyter Notebook |
+| Networking & security | Networking fundamentals, TCP/IP, routing and switching, cybersecurity fundamentals |
 
-## Run the source locally
-Install Node.js, then run:
+**Currently learning:** Microsoft Fabric and Microsoft Azure fundamentals.
 
-```bash
-cd portfolio-source
-npm install
-npm run dev
-```
+## Featured projects
 
-To create a production build:
+### 1. AI-Enhanced Retail Sales & Profit Analysis
+An interactive retail analytics dashboard with business KPIs, advanced sales and customer analysis, Excel/PDF reporting, a Random Forest forecasting baseline, and optional Gemini-powered insights.
 
-```bash
-npm run build
-```
+**Tech:** Python, Pandas, Streamlit, Plotly, Scikit-learn, Gemini API  
+[View repository](https://github.com/manasa1134/AI-Enhanced-Retail-Sales-Profit-Analysis)
 
-The root `index.html` remains the current GitHub Pages entry point. The full editable source is preserved separately in `portfolio-source/`.
+### 2. E-Commerce Sales Analytics & AI Dashboard
+An analytics application for 15,000 e-commerce orders, featuring data cleaning, SQL analysis, KPI dashboards, RFM segmentation, discount analysis, forecasting baselines, and a data-grounded analyst chatbot.
+
+**Tech:** Python, SQL, Pandas, FastAPI, Streamlit, Plotly, Gemini API  
+[View repository](https://github.com/manasa1134/E-Commerce-Sales-Analytics-AI-Dashboard)
+
+### 3. Help Desk Ticket Analysis – AI Agent
+A help-desk ticket analytics project combining a Power BI dashboard with a natural-language question-answering workflow and validation against Python/Power BI results.
+
+**Tech:** Python, Pandas, Power BI, n8n, NocoDB, Claude API  
+[View repository](https://github.com/manasa1134/Help-Desk-Ticket-Analysis-AI-Agent)
+
+### More projects
+
+- [AI-Powered Supply Chain & Inventory Intelligence](https://github.com/manasa1134/AI-Powered-Supply-Chain-Inventory-Intelligence)
+- [Retail Sales Forecasting](https://github.com/manasa1134/Retail-sales-forecasting)
+- [Uber Rides India – Analytics & AI](https://github.com/manasa1134/Uber-Rides-India-Analytics-AI)
+- [Cyber Attack Prediction – Traditional ML to Generative AI](https://github.com/manasa1134/Cyber-Attack-Prediction-From-Traditional-Machine-Learning-to-Generative-Artificial-Intelligence)
+- [Intelligent Video Surveillance System](https://github.com/manasa1134/Intelligent-Video-Surveillance-System)
+- [Women Safety System](https://github.com/manasa1134/Women-Safety-System)
+
+## Experience & learning
+
+- **3Skills – Data Analytics internship:** worked on e-commerce data analysis, data preparation, dashboarding, and analytics application features.
+- **Tata iQ – GenAI Powered Data Analytics Job Simulation (Forage):** completed exploratory data analysis, predictive-modelling framework design, and AI-driven strategy work.
+- **AI-ML Virtual Internship (EduSkills):** practical learning in machine learning workflows and model development.
+
+## Education
+
+- **B.Tech, Computer Science and Engineering (AI & ML)** — ACE Engineering College, 2026
+- **Diploma, Electrical and Electronics Engineering** — Vatsalya Institute of Science and Technology, 2023
+- **SSC** — Z.P.H.S, 2020
+
+## Career interests
+
+Open to entry-level and fresher opportunities in **Data Analytics, Junior Data Analyst, MIS/Reporting Analyst, BI/Data Operations, and AI-enabled analytics** roles.
+
+I am continuously improving my skills through hands-on projects, structured learning, and practical problem-solving.
+
+---
+*Thanks for visiting my GitHub profile. Feel free to explore the repositories and connect with me on LinkedIn.*
